@@ -21,6 +21,7 @@ footer {
   margin: 0 auto;
   justify-content: space-between;
   padding: 20px;
+  color: inherit;
 }
 
 .footer-logo {
