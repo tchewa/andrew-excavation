@@ -1,0 +1,46 @@
+.cta-button {
+  padding: 5px 10px;
+  border: 5px solid transparent;
+  font-family: 'Bebas Neue', sans-serif;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+  text-transform: uppercase;
+
+  &.primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+
+    &:hover {
+      background-color: transparent;
+      border: 5px solid var(--primary-color);
+      color: var(--primary-color);
+    }
+  }
+
+  &.secondary {
+    border: 5px solid var(--secondary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+
+    &:hover {
+      border: 5px solid var(--secondary-color);
+      background-color: transparent;
+    }
+  }
+
+  &.tertiary {
+    border: 5px solid var(--tertiary-color);
+    color: var(--black);
+
+    &:hover {
+      background-color: var(--tertiary-color);
+      color: var(--white);
+    }
+  }
+}
+
+button {
+  cursor: pointer;
+}

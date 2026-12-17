@@ -1,0 +1,21 @@
+/*
+ Theme Name:   Andrew Excavation
+ Author:       Ryan Wassom
+ Description:  A custom theme for Andrew Excavation
+ Version:      1.0.0
+ Text Domain:  andrew-excavation
+*/
+@import url('styles/variables.css');
+@import url('styles/normalize.css');
+@import url('styles/header.css');
+@import url('styles/slider.css');
+@import url('styles/typography.css');
+@import url('styles/layout.css');
+@import url('styles/buttons.css');
+@import url('styles/cta-bar.css');
+@import url('styles/services.css');
+@import url('styles/hero.css');
+@import url('styles/contact.css');
+@import url('styles/faqs.css');
+@import url('styles/sections.css');
+@import url('styles/footer.css');

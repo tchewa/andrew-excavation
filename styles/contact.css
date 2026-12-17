@@ -1,0 +1,285 @@
+.contact-form-section {
+  display: flex;
+  margin-top: 110px;
+  justify-content: space-evenly;
+
+  .contact-form {
+    padding: 2rem 3rem;
+    flex: 1;
+    position: relative;
+    max-width: 50%;
+
+    h1 {
+      margin-top: 20px;
+    }
+  }
+
+  .contact-image {
+    max-width: 50%;
+    flex: 1;
+    background-size: cover;
+    background-position: right;
+  }
+}
+
+.nf-form-cont {
+  margin-top: 35px;
+}
+
+.nf-form-title,
+.nf-form-fields-required {
+  display: none;
+}
+
+.required-note {
+  font-size: 14px;
+  color: var(--black);
+  position: absolute;
+  font-weight: 800;
+  bottom: 30px;
+  right: 100px;
+
+  @media (max-width: 1024px) {
+    position: relative;
+    bottom: auto;
+    right: auto;
+  }
+}
+
+.nf-error-msg,
+.nf-error {
+  color: var(--primary-color) !important;
+
+  .ninja-forms-field {
+    border: 1px solid var(--primary-color) !important;
+  }
+}
+
+.nf-field-label {
+  margin-bottom: 5px !important;
+}
+
+.nf-field-element {
+  textarea {
+    border: none;
+    padding: 12px 14px;
+    background-color: var(--quartenary-color);
+    resize: none !important;
+  }
+
+  input {
+    border: none;
+    padding: 12px 14px;
+    background-color: var(--quartenary-color);
+
+    &::placeholder {
+      color: var(--dark);
+      font-size: 20px;
+    }
+  }
+}
+
+.ninja-forms-req-symbol {
+  color: var(--black) !important;
+}
+
+.ninja-forms-field {
+  &.nf-element[type='submit'] {
+    padding: 0.75rem 1rem;
+    border: 5px solid transparent;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+    color: var(--white);
+    background-color: var(--primary-color);
+
+    &:hover {
+      background-color: transparent;
+      color: var(--primary-color);
+      border: 5px solid var(--primary-color);
+    }
+
+    @media (max-width: 900px) {
+      padding: 0.55rem 0.7rem;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+    }
+  }
+}
+
+.nf-error-required-error,
+.nf-error-field-errors {
+  font-size: 0.9rem;
+}
+
+.reviews-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 30px auto 0;
+  justify-content: space-between;
+}
+
+.review-card {
+  flex: 1 1 calc(33.333% - 50px);
+  max-width: calc(33.333% - 50px);
+  display: flex;
+  justify-content: space-between;
+  min-width: 250px;
+  padding: 20px;
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.25);
+  text-align: right;
+  position: relative;
+}
+
+.quote-icon {
+  max-width: 10%;
+
+  img {
+    max-width: 30px;
+    max-height: 30px;
+  }
+}
+
+.author {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: var(--black);
+}
+
+.review-text {
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--black);
+  font-weight: 600;
+  margin: 0;
+}
+
+.review-content {
+  max-width: 90%;
+}
+
+/* Tablet adjustments */
+@media (max-width: 1024px) {
+  .contact-form-section {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+
+    .contact-form {
+      width: 100%;
+      padding: 30px 30px;
+      max-width: none;
+    }
+  }
+
+  .reviews-container {
+    gap: 30px;
+    padding: 10px;
+  }
+
+  .review-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+    min-width: 200px;
+    padding: 15px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .contact-form-section {
+    flex-direction: column;
+    margin-top: 30px;
+
+    .contact-form,
+    .contact-image {
+      max-width: 100%;
+
+      textarea {
+        height: 100px;
+      }
+    }
+
+    .contact-form {
+      padding-top: 4rem;
+    }
+
+    .contact-image {
+      min-height: 250px;
+      width: 100%;
+      background-position: center;
+      padding-top: 1rem;
+    }
+  }
+
+  .required-note {
+    position: static;
+    margin-top: 10px;
+    right: auto;
+    bottom: auto;
+    text-align: left;
+    font-size: 12px;
+  }
+
+  .nf-field-element input,
+  .nf-field-element textarea {
+    font-size: 16px;
+    padding: 10px 8px;
+  }
+
+  .reviews-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 5px;
+    max-width: 100%;
+  }
+
+  .review-card {
+    max-width: 100%;
+    min-width: 0;
+    padding: 10px;
+    font-size: 14px;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .author {
+    font-size: 18px;
+  }
+
+  .reviews {
+    &.section {
+      padding: 2rem 1rem;
+    }
+  }
+
+  .review-text {
+    font-size: 14px;
+  }
+
+  .quote-icon img {
+    max-width: 20px;
+    max-height: 20px;
+  }
+
+  .review-content {
+    max-width: 100%;
+  }
+}
+
+.nf-response-msg {
+  z-index: 2;
+  background-color: var(--white);
+  padding: 0 0 20px;
+  position: relative;
+
+  &:focus {
+    outline: none;
+  }
+}

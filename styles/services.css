@@ -1,0 +1,112 @@
+.services-section {
+  background-color: var(--white);
+}
+
+.remodel {
+  margin: 10px 0;
+
+  &:first-child {
+    margin-top: 0;
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.remodel-content {
+  display: flex;
+  background-color: var(--white);
+  align-items: center;
+
+  .remodel-info {
+    display: flex;
+    flex: 1;
+    width: 50%;
+
+    .info-container {
+      padding: 40px 80px;
+      text-align: left;
+    }
+
+    @media (max-width: 1024px) {
+      width: 100%;
+      order: 2;
+
+      .info-container {
+        padding: 20px;
+      }
+    }
+  }
+
+  &.reverse {
+    flex-direction: row-reverse;
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .remodel-info {
+      text-align: right;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.remodel-image {
+  flex: 1;
+  background-size: cover !important;
+  width: 50%;
+  min-height: 600px;
+  background-position: center !important;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    min-height: 200px;
+    order: 1;
+    background-position: center !important;
+  }
+}
+
+.services-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.service-card {
+  background: var(--white);
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  display: block;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+a.service-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.service-icon img {
+  max-width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.service-card h3 {
+  margin: 0;
+  font-size: 1.2em;
+}

@@ -1,0 +1,137 @@
+.bebas-neue-regular {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.montserrat {
+  font-family: 'Montserrat', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-size: 20px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1 {
+  font-size: 65px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--primary-color);
+  margin: 0;
+  line-height: normal;
+}
+
+h2 {
+  font-size: 45px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  line-height: normal;
+  color: var(--primary-color);
+}
+
+h3 {
+  font-size: 30px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  line-height: normal;
+  color: var(--primary-color);
+}
+
+h4 {
+  font-size: 22px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: normal;
+  color: var(--primary-color);
+}
+
+.subhead-hero,
+.subheading {
+  font-size: 24px;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.small {
+  font-size: 16px;
+}
+
+.bold {
+  font-weight: 800;
+}
+
+.title {
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  body {
+    font-size: 18px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+
+  h4 {
+    font-size: 18px;
+  }
+
+  .subhead-hero,
+  .subheading {
+    font-size: 20px;
+  }
+
+  .small {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  h4 {
+    font-size: 16px;
+  }
+
+  .subhead-hero,
+  .subheading {
+    font-size: 18px;
+  }
+
+  .small {
+    font-size: 14px;
+  }
+}
